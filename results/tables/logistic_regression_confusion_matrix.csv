@@ -1,0 +1,5 @@
+"Predicted","Actual","Freq"
+"Normal","Normal",6
+"Tumor","Normal",0
+"Normal","Tumor",1
+"Tumor","Tumor",5

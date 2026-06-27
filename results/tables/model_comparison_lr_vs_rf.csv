@@ -1,0 +1,3 @@
+"Model","Accuracy","Sensitivity","Specificity","AUC","Top_Features_Also_DEG","Interpretability"
+"Logistic Regression",0.916666666666667,0.833333333333333,1,0.888888888888889,9,"High (coefficients)"
+"Random Forest",1,1,1,1,15,"Moderate (importance scores)"
